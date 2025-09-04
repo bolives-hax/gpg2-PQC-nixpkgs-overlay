@@ -1,0 +1,57 @@
+{
+  "nodes": {
+    "gnupg_2_5_5Src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1741354029,
+        "narHash": "sha256-+gAFpFTn2E9RdOb3xwapLWE24Pw7XY1lh2pUysyt2Ps=",
+        "type": "tarball",
+        "url": "https://www.gnupg.org/ftp/gcrypt/gnupg/gnupg-w32-2.5.5_20250307.tar.xz"
+      },
+      "original": {
+        "narHash": "sha256-+gAFpFTn2E9RdOb3xwapLWE24Pw7XY1lh2pUysyt2Ps=",
+        "type": "tarball",
+        "url": "https://www.gnupg.org/ftp/gcrypt/gnupg/gnupg-w32-2.5.5_20250307.tar.xz"
+      }
+    },
+    "libgcrypt_1_11Src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1718789383,
+        "narHash": "sha256-EwZuhH5Bhw8U8rSP9hZasVtzDcaLgpjLCpDirXYLI+E=",
+        "type": "tarball",
+        "url": "https://www.gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.11.0.tar.bz2"
+      },
+      "original": {
+        "narHash": "sha256-EwZuhH5Bhw8U8rSP9hZasVtzDcaLgpjLCpDirXYLI+E=",
+        "type": "tarball",
+        "url": "https://www.gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.11.0.tar.bz2"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1747958103,
+        "narHash": "sha256-qmmFCrfBwSHoWw7cVK4Aj+fns+c54EBP8cGqp/yK410=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "fe51d34885f7b5e3e7b59572796e1bcb427eccb1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "gnupg_2_5_5Src": "gnupg_2_5_5Src",
+        "libgcrypt_1_11Src": "libgcrypt_1_11Src",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
