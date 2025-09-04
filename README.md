@@ -1,8 +1,14 @@
 
 
-Usage: 
+# binary compilation: 
+
+there are also releases, since everything there is statically build they should work on nearly every
+linux system including android(i.e Termux[tested] or other terminal emulators).
 
 ## Native compiliation
+
+> [!Note]
+> Everything was compiled on an aarch64 host running Nix (not NixOS) (with sandboxing disabled)
 
 ### to just build gnupg for your current architecture (dynamically linked)
 ```sh
